@@ -57,3 +57,4 @@ The project utilizes MongoDB as the backend database for storing scraped data. T
 Feel free to explore the codebase and customize the scraper to suit your specific requirements. If you encounter any issues or have suggestions for improvement, please open an issue on the GitHub repository.
 
 Happy scraping! 🕵️‍♂️🚀# climate_visibility
+# review-scrapper-main
